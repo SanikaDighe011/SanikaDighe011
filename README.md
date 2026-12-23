@@ -1,85 +1,59 @@
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SanikaDighe011/SanikaDighe011/main/SanikaDighe011-banner.svg" alt="Sanika Dighe Banner" width="100%">
-  
-  <h3>Artificial Intelligence &amp; Data Science Student</h3>
-  <p>Exploring AI, data, machine learning, and practical problem-solving.</p>
-  
+
+# 👋 Hi, I'm Sanika Dighe!
+
+### Artificial Intelligence & Data Science Student
+
+<img src="https://raw.githubusercontent.com/SanikaDighe011/SanikaDighe011/main/SanikaDighe011-banner.svg" alt="Sanika Dighe Banner" width="100%">
+
+<p>
   <a href="https://github.com/SanikaDighe011">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://github.com/SanikaDighe011?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+  <a href="https://www.linkedin.com/in/sanika-dighe-30739431b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
+  <a href="mailto:sanikadighe2@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
+
 </div>
 
 ---
 
-## 👋 About Me
+## 🚀 About Me
 
-Hi, I'm **Sanika Dighe**, an **Artificial Intelligence and Data Science (AIDS) student**.
+Hi! I'm **Sanika Dighe**, an Artificial Intelligence and Data Science student passionate about technology, programming, and innovation.
 
-I'm interested in how programming, data, and artificial intelligence can be used to solve practical problems. I'm building my skills through coursework, practice, and projects, and I'll share my learning journey here on GitHub.
+- 🎓 Studying Artificial Intelligence and Data Science.
+- 💻 Interested in software development and problem-solving.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Science and Data Analytics.
+- 🌱 Continuously learning new technologies and building projects.
+- 🤝 Open to collaboration and learning opportunities.
 
-## 🎯 What I'm Working Toward
+---
 
-- 📊 Strengthening my data analysis and problem-solving skills
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 💻 Practising programming and core computer science concepts
-- 🛠️ Building practical projects and documenting what I learn
-- 🌱 Learning continuously through experimentation and collaboration
+## 🎯 Currently Learning
 
-## 🧠 Areas of Interest
+- Python Programming
+- Machine Learning
+- Data Science
+- Artificial Intelligence
+- Web Development
+- Data Structures and Algorithms
+
+---
+
+## 💡 Areas of Interest
 
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-Exploring-6f42c1?style=flat-square)
-![Data Science](https://img.shields.io/badge/Data_Science-Exploring-0969da?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Exploring-1a7f37?style=flat-square)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-Exploring-bc4c00?style=flat-square)
-![Problem Solving](https://img.shields.io/badge/Problem_Solving-Practising-8250df?style=flat-square)
-
----
-
-## 🚀 Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📘 ADP_LAB</h3>
-      <p>Explore the code and files in this repository.</p>
-      <a href="https://github.com/SanikaDighe011/ADP-_LAB">View Repository →</a>
-    </td>
-    <td width="50%">
-      <h3>🎓 Sanjivani</h3>
-      <p>Explore the available work and files in this repository.</p>
-      <a href="https://github.com/SanikaDighe011/Sanjivani">View Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🐍 Python Project</h3>
-      <p>A Python/Jupyter Notebook repository.</p>
-      <a href="https://github.com/SanikaDighe011/python-project">View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>💻 My Project</h3>
-      <p>Explore the source files and implementation.</p>
-      <a href="https://github.com/SanikaDighe011/my_project">View Project →</a>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <a href="https://github.com/SanikaDighe011?tab=repositories">Browse All Repositories →</a>
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SanikaDighe011&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanikaDighe011&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" width="49%">
-</div>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Exploring-0969da?style=flat-square)
+![Data Science](https://img.shields.io/badge/Data_Science-Exploring-1a7f37?style=flat-square)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-Exploring-bc4c00?style=flat-square)
+![Software Development](https://img.shields.io/badge/Software_Development-Learning-8250df?style=flat-square)
 
 ---
 
@@ -148,36 +122,98 @@ I'm interested in how programming, data, and artificial intelligence can be used
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-<p><em>✨ Continuously learning, experimenting, and building practical projects.</em></p>
+---
+
+## 🚀 Featured Projects
+
+Here are some of my projects and repositories.
+
+| Project | Description | Repository |
+|---|---|---|
+| 📊 **Olist Analytics** | Analytics project repository. | [View Project](https://github.com/SanikaDighe011/olist-analytics) |
+| 📄 **PDF QA Bot** | PDF question-answering project. | [View Project](https://github.com/SanikaDighe011/pdf-qa-bot) |
+| 👥 **Teamflow** | Teamflow project repository. | [View Project](https://github.com/SanikaDighe011/teamflow) |
+| 💬 **DocuChat** | Document chat project repository. | [View Project](https://github.com/SanikaDighe011/docuchat) |
+| 🐱 **Cat vs Dog Classifier** | Image classification project. | [View Project](https://github.com/SanikaDighe011/cat-vs-dog-classifier) |
+| 🤖 **Self-Learning Delivery Robot** | Delivery robot project repository. | [View Project](https://github.com/SanikaDighe011/self-learning-delivery-robot) |
+| 📈 **BI Executive Decision Capstone** | Business intelligence capstone project. | [View Project](https://github.com/SanikaDighe011/bi-executive-decision-capstone) |
+
+<p align="center">
+  <a href="https://github.com/SanikaDighe011?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories">
+  </a>
+</p>
 
 ---
 
-## 🌱 Contribution Activity
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SanikaDighe011&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" width="100%">
+
+<img src="https://github-readme-stats.vercel.app/api?username=SanikaDighe011&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanikaDighe011&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" width="49%">
+
 </div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=SanikaDighe011&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SanikaDighe011&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" width="100%">
+
+</div>
+
+---
+
+## 🌱 My Goals
+
+- Build more real-world AI and Machine Learning projects.
+- Improve my programming and problem-solving skills.
+- Explore new tools and technologies.
+- Contribute to open-source projects.
+- Collaborate with other developers and learners.
 
 ---
 
 ## 🤝 Connect With Me
 
 <div align="center">
-  <a href="https://github.com/SanikaDighe011">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/sanika-dighe-30739431b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:sanikadighe2@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <p>💬 Feel free to connect with me for collaboration, learning, and exciting opportunities!</p>
+
+<a href="https://github.com/SanikaDighe011">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+<a href="https://www.linkedin.com/in/sanika-dighe-30739431b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="mailto:sanikadighe2@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+</a>
+
 </div>
 
 ---
 
 <div align="center">
-  <p><i>“Small steps every day lead to big results.”</i></p>
-  <img src="https://komarev.com/ghpvc/?username=SanikaDighe011&style=flat-square&color=blueviolet" alt="Profile Views">
+
+### 💜 Thanks for visiting my profile!
+
+*"Keep learning, keep building, and keep growing."*
+
+<img src="https://komarev.com/ghpvc/?username=SanikaDighe011&style=flat-square&color=blueviolet" alt="Profile Views">
+
 </div>
